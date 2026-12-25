@@ -9,3 +9,4 @@
 "J5","1","Screw_Terminal_01x02","","","","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","~"
 "R1","1","330","","","","Resistor_SMD:R_0805_2012Metric","~"
 "SW1","1","SW_Push","","","","Button_Switch_THT:SW_PUSH_6mm","~"
+"ESP32","1","ESP32-S3 Dev board","","","","Price: 12.49 ","https://www.amazon.com/gp/product/B0CSD5NZDJ?smid=A2SA28G0M1VPHD&psc=1"
