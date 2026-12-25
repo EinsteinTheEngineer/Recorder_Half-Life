@@ -11,3 +11,7 @@ Heres the 3D view: (cool)
 <img width="396" height="876" alt="Screenshot 2026-10-25 212646" src="https://github.com/user-attachments/assets/b80edc1b-11a0-42ae-b9dd-951c3e18a122" />
 
 The parts outside the BOM.csv, these would be the INMP441 microphone, ESP32-S3 (dev-board), and this was all coded on Arduino IDE so that's why I didn't link Hackatime.
+
+HERE IS THE BOM: THERE IS NO OTHER PARTS THAT I CAN ADD SINCE THE REST OF THE PARTS IS THE PCB
+<img width="1756" height="548" alt="image" src="https://github.com/user-attachments/assets/1fdf1251-15c8-4266-ad90-24ec2f57fce6" />
+
